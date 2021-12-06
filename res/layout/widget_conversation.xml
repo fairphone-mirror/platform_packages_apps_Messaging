@@ -39,7 +39,7 @@
             android:freezesText="true" />
         <ImageView
             android:id="@+id/launcher_icon"
-            android:src="@drawable/ic_launcher"
+            android:src="@mipmap/ic_launcher"
             android:layout_height="wrap_content"
             android:layout_width="0dip"
             android:layout_weight = "1"
@@ -104,7 +104,7 @@
         android:background="@drawable/widget_hr"
         android:importantForAccessibility="no"
         android:contentDescription="@null"
-        android:layout_marginTop="-24dp"
+        android:layout_marginTop="-2dp"
         android:layout_alignParentBottom="true"
         />
 </RelativeLayout>
